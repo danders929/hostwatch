@@ -21,7 +21,7 @@ def parse_meminfo(text):
 
 
 def is_healthy(disk_percent, limit):
-    return disk_percent <= limit
+    return disk_percent < limit
 
 
 def collect():
