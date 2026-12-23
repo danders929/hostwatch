@@ -1,0 +1,7 @@
+[Unit]
+Description=Check that Hostwatch is healthy
+
+[Service]
+Type=oneshot
+DynamicUser=true
+ExecStart=/usr/local/bin/hostwatch-healthcheck
