@@ -35,6 +35,7 @@ def collect():
         "load_1m": load,
         "memory_percent": memory,
         "disk_percent": round(100 * disk.used / disk.total, 1),
+	"hostname": os.uname().nodename,
     }
 
 
